@@ -1,5 +1,11 @@
 # SpaceX Launch Data Web Scraping
 
+> **This repository has moved.** It is now stage `02-web-scraping` of the combined project, with its full commit history:
+> **[spacex-falcon9-landing-prediction/02-web-scraping](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/02-web-scraping)**
+>
+> This copy is archived and will not be updated.
+
+
 **Scraping historical Falcon 9 launch records from Wikipedia's HTML tables with BeautifulSoup and parsing them into a structured DataFrame.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
